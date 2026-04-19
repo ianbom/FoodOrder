@@ -1,0 +1,14 @@
+{
+    "agents": [
+        "copilot"
+    ],
+    "skills": [
+        "fortify-development",
+        "laravel-best-practices",
+        "mcp-development",
+        "wayfinder-development",
+        "pest-testing",
+        "inertia-react-development",
+        "tailwindcss-development"
+    ]
+}
