@@ -6,6 +6,10 @@ declare module '@inertiajs/core' {
             name: string;
             auth: Auth;
             sidebarOpen: boolean;
+            tableSession: {
+                id: number | null;
+                number: string | null;
+            };
             [key: string]: unknown;
         };
     }

@@ -9,9 +9,10 @@
 
 @theme {
     --font-sans:
-        'Instrument Sans', ui-sans-serif, system-ui, sans-serif,
+        'Inter', ui-sans-serif, system-ui, sans-serif,
         'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
         'Noto Color Emoji';
+    --font-serif: 'Playfair Display', Georgia, serif;
 
     --radius-lg: var(--radius);
     --radius-md: calc(var(--radius) - 2px);
@@ -62,6 +63,17 @@
 }
 
 :root {
+    --brown-950: #1c0f06;
+    --brown-900: #2c1a0e;
+    --brown-800: #3e2410;
+    --brown-700: #5c3317;
+    --brown-600: #7b4a22;
+    --brown-400: #b8864e;
+    --brown-200: #e8cfa0;
+    --brown-100: #f4e8d0;
+    --brown-50: #faf4ec;
+    --cream: #fffdf9;
+
     --background: oklch(1 0 0);
     --foreground: oklch(0.145 0 0);
     --card: oklch(1 0 0);
@@ -139,5 +151,11 @@
 
     body {
         @apply bg-background text-foreground;
+        background-color: var(--brown-50);
+        color: var(--brown-900);
+    }
+
+    .font-heading {
+        font-family: var(--font-serif);
     }
 }
